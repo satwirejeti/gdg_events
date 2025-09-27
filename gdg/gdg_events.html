@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GDG GITAM Visakhapatnam - Upcoming Events</title>
+    <style>
+        body{
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            margin: 0%;
+            padding: 0%;
+            background:linear-gradient(120deg,#ff87fb,#70d4f0,#efb279,#e78686);
+            background-size: 1000% 1000%;
+            animation: gradient 18s ease infinite;
+        }
+
+         @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      color: rgb(29, 29, 29);
+      text-shadow: 1px 1px 4px rgba(163, 153, 153, 0.4);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 8px;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    .event {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .event h2 {
+      margin: 0 0 10px;
+      background: linear-gradient(to right, #4285F4, #34A853);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .details {
+      display: none;
+      margin-top: 10px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .event button {
+      margin-top: 10px;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(45deg, #868be7, #9abce3);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .event button:hover {
+      opacity: 0.9;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: white;
+      background: rgba(0,0,0,0.3);
+      margin-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.3);
+    }
+</style>
+
+    <body>
+        <header>
+            <h1>Google Developer Groups on Campus</h1>
+            <p> Join the exiciting upcoming events to Connect, learn, and make an impact with like-minded developers</p>
+        </header>
+
+        <div class="container">
+        <div class="event">
+        <h2>DevFest 2025</h2>
+        <button onclick="toggleDetails(this)">View Details</button>
+         <div class="details">
+        <p><strong>When:</strong>1st November 2025<br> 9:30 AM – 6:00 PM (GMT+5:30)</p>
+        <p><strong>Where:</strong> GITAM University, Visakhapatnam</p>
+        <p><strong>What to expect:</strong> 
+            <ul>
+            <li>Expert Sessions: Get hands-on with the latest in Android, Web, Cloud, Firebase, Flutter, and machine learning from industry leaders and Google experts.</li>
+            <li> Hands-on Workshops: Dive deep into code with our practical, hands-on workshops. Get ready to build, debug, and learn new skills directly from experts!</li>
+            <li> Networking Opportunities: Connect with a vibrant community of developers, designers, and tech enthusiasts. Share your ideas, find collaborators, and expand your professional network.</li>
+            <li>Exciting Swag and Giveaways: Who doesn't love free stuff? We'll have plenty of cool DevFest swag and other goodies up for grabs.</li></p>
+      </div>
+    </div>
+        <div class="event">
+      <h2>Android Study Jam</h2>
+      <button onclick="toggleDetails(this)">View Details</button>
+      <div class="details">
+        <p><strong>When:</strong> October 20, 2025</p>
+        <p><strong>Where:</strong> GITAM Vishweshvaraya Bhavan , Visakhapatnam</p>
+        <p><strong>What to expect:</strong> This hands-on session focuses on Android app development using Kotlin.
+            <ul>
+                <li>Learn the basics of building Android apps, including layouts, activities, and user interactions. </li>
+                <li>You'll also explore how to use APIs, handle data storage, and debug your apps.</li>
+                <li>By the end,you'll have built a simple Android app and gained confidence to develop more complex apps in the future.</li>
+            </ul>
+             </p>
+      </div>
+    </div>
+
+    <div class="event">
+      <h2>Baseline Tooling Hackathon</h2>
+      <button onclick="toggleDetails(this)">View Details</button>
+      <div class="details">
+        <p><strong>When:</strong> October 06,2025  </p>
+        <p><strong>Where:</strong>Virtual </p>
+        <p><strong>What to expect:</strong> Are you ready to engineer the future of the web? Join the Baseline Tooling Hackathon and help us accelerate the adoption of modern web features by building innovative tools.</p>
+      </div>
+    </div>
+
+    <div class="event">
+      <h2>Firebase Crash Course</h2>
+      <button onclick="toggleDetails(this)">View Details</button>
+      <div class="details">
+        <p><strong>When:</strong>November 20, 2025</p>
+        <p><strong>Where:</strong>GITAM ICT Bhavan, Vishakapatanam</p>
+        <p><strong>What to expect:</strong> Learn how to build backend services quickly using Firebase.<ul>
+                <li>Topics include authentication, real-time database management, cloud functions, and hosting.</li>
+                <li>You'll create a small app integrated with Firebase features, gaining practical knowledge to speed up app development and focus on frontend and UX.</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="event">
+      <h2>Kaggle competitions</h2>
+      <button onclick="toggleDetails(this)">View Details</button>
+      <div class="details">
+        <p><strong>When:</strong>Ongoing</p>
+        <p><strong>Where:</strong>Virtual </p>
+        <p><strong>What to expect:</strong> Grow your skills like data science, machine learning, and large language models through Kaggle's exciting competitions. Explore both timely and ongoing options now.</p>
+      </div>
+    </div>
+  </div>
+
+    <footer>
+    <button style="margin-top: 10px;padding: 8px 15px;border: none;border-radius: 8px;background: linear-gradient(45deg, #868be7, #9abce3);
+    color: white;font-weight: bold;cursor: pointer;transition: 0.3s;" onclick="window.open('https://dsc-portal-gamma.vercel.app/', '_blank')">Register for more </button>
+<br>
+    &copy; 2025 GDGoC GITAM Visakhapatnam | Powered by Google Developer Groups
+    </footer>
+
+    <script>
+    function toggleDetails(button) {
+      const details = button.nextElementSibling;
+      if (details.style.display === "block") {
+        details.style.display = "none";
+        button.textContent = "View Details";
+      } else {
+        details.style.display = "block";
+        button.textContent = "Hide Details";
+      }
+    }
+    </script>
+    </body>   
+
+</html>
